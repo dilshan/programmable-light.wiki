@@ -32,6 +32,6 @@ _All the components listed below are based on version 1.1 of the schematic / PCB
 | J2                             | 2 way screw terminal                      | 1        |       |
 | J3                             | DC barrel jack base                       | 1        |       |
 | L1                             | 220µH inductor                            | 1        | CD-54 SMD power inductor.      |
-| SW1, SW2, SW3                  | Generic tactatile push switch             | 3        |       |
+| SW1, SW2, SW3                  | Generic tactile push switch               | 3        |       |
 | LED                            | 7W LED module and heatsink                | 1        |       |
 | BT                             | 3V CR2025 / CR2032 battery                | 1        |       |
