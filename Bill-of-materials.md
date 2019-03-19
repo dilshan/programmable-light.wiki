@@ -20,7 +20,7 @@ _All the components listed below are based on version 1.1 of the schematic / PCB
 | D1                             | SS14                                      | 1        |       |
 | D2                             | Red LED                                   | 1        | 3528 package.      |
 | Y1                             | 4.00MHz crystal                           | 1        | HC-49S SMD package.|
-| Y2                             | 32.768kHz crystal                         | 1        | TC38 package.      |
+| Y2                             | 32.768kHz crystal                         | 1        | TC-38 package.      |
 | U1                             | ATmega8L                                  | 1        | TQFP-32 SMD package. |
 | U2                             | DS1307Z+T&R                               | 1        | SO-8 SMD package.    |
 | U3                             | MC34063AD                                 | 1        | SO-8 SMD package.    |
@@ -35,3 +35,13 @@ _All the components listed below are based on version 1.1 of the schematic / PCB
 | SW1, SW2, SW3                  | Generic tactile push switch               | 3        |       |
 | LED                            | 7W LED module and heatsink                | 1        |       |
 | BT                             | 3V CR2025 / CR2032 battery                | 1        |       |
+
+## Component references and link to datasheets
+
+| Designator         | Component   | Vendor           | Description                                      | Product page                                                |
+|--------------------|-------------|------------------|--------------------------------------------------|-------------------------------------------------------------|
+| U1                 | ATmega8L    | Atmel            | 8MHz, 8kB Flash, 1kB SRAM, 512B EEPROM 8-bit MCU | https://www.microchip.com/wwwproducts/en/ATmega8            |
+| U2                 | DS1307Z+T&R | Maxim Integrated | Low power, serial, real-time clock               | https://datasheets.maximintegrated.com/en/ds/DS1307.pdf     |
+| U3                 | MC34063AD   | ON Semiconductor | 1.5A, step-up/down/inverting switching regulator | http://www.onsemi.com/pub_link/Collateral/MC34063A-D.PDF    |
+| Q1, Q2, Q3, Q4, Q5 | MMBT3904    | ON Semiconductor | NPN general purpose amplifier                    | https://www.onsemi.com/pub/Collateral/PZT3904-D.pdf         |
+| Q6                 | RF1S540SM   | Harris           | N-Channel power MOSFET                           | https://users.ece.utexas.edu/~valvano/Datasheets/IRF540.pdf |
