@@ -29,7 +29,9 @@ After assembling board may look similar to the images in below:
 Instead of using a built-in 7W LED driver, if you plan to use this controller with any other drive mechanism or circuitry then follow the below-mentioned steps:
 
 1. Cut-open JP1 jumper located at the top layer of the PCB. 
+[[images/jp1-open.jpg]]
 2. Connect driver circuit to the Pin1 of JP1 jumper. 
+[[images/jp1-pin1.jpg]]
 
 As mentioned above if you plan to use this controller with an external drive circuitry then you don't need to solder following components into the PCB.
 
