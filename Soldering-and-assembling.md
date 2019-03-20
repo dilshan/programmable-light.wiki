@@ -26,6 +26,17 @@ After assembling board may look similar to the images in below:
 
 [[images/bottom-board-small.png]]
 
+Instead of using a built-in 7W LED driver, if you plan to use this controller with any other drive mechanism or circuitry then follow the steps listed in below.
+
+1. Cut-open JP1 jumper located at the top layer of the PCB. 
+2. Connect driver circuit to the Pin1 of JP1 jumper. 
+
+As mentioned above if you plan to use this controller with an external drive circuitry then you don't need to solder following components into the PCB.
+
+* R19, R20
+* Q5, Q6
+* J2
+
 ## Soldering 7W LED module
 
 Before soldering 7W LED module, fix it to the given heatsink. To provide sufficient thermal transfer make sure to apply thermal grease between the LED module and heatsink. 
