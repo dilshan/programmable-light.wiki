@@ -25,4 +25,4 @@ The generic steps to flash the light controller board are provided below:
 
 1. Disconnect 24V power input from the light controller board.
 2. Connect ISP header with AVR ISP programmer. Make sure to connect +5V and GND terminals in exact order. Wrong polarities may damage ATmega8 and other chips in the light controller board.
-3. Connect the ISP adapter to the PC and start uploading firmware.
+3. Connect the ISP adapter to the PC and start uploading firmware and fuse settings to the MCU.
