@@ -24,3 +24,6 @@ After soldering SMD components, install the remaining component in the following
 
 Before soldering 7W LED module, fix it to the given heatsink. To provide sufficient thermal transfer make sure to apply thermal grease between the LED module and heatsink. 
 
+[[images/led-module.png]]
+
+While LED lighting for long hours its temperature increase up to 70°C - 80°C. Because of this, make sure to take necessary action(s) to isolate _J2 to the LED_ wire line with temperature. To overcome this, in prototype build I drive this wire through a high-temperature Basalt sleeve.
