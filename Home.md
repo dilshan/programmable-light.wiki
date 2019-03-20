@@ -7,3 +7,7 @@ Programmable light which described in this document is 8-bit microcontroller bas
 This light controller is designed to work with commonly available 7W LED modules. This unit is designed to work with 24V DC power source. 
 
 [[images/block-diagram.svg]]
+
+As illustrated above the core component of this light controller is Atmel ATmega8 8bit microcontroller (MCU). The firmware which loaded into ATmega8 defines the functionality of this light controller. Apart from that EEPROM of ATmega8 is used to save the user settings of this system. 
+
+DS1307 real-time clock (RTC) is used to maintain the system time. Its battery backup feature supports this system to keep system time during the power interruptions. 
