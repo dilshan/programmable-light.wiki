@@ -11,3 +11,5 @@ If you plan to build firmware using the source code, use Atmel Studio 7 or newer
 AVR ISP adapter is required to upload the firmware into ATmega8 MCU. In given PCB design ISP header can use to connect those programmers. The connection layout may depend on the programmer model. For more information refer the documentation provided with the ISP. 
 
 While at the prototyping stages I mainly used [USBasp](https://www.fischl.de/usbasp/) programmer to flash the light controller board. 
+
+The generic steps to flash the light controller board are provided below:
