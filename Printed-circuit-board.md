@@ -14,7 +14,9 @@ The parameters which I used to manufacture the PCB is in the below table:
 | PCB solder mask  | Green            |
 
 3D rendered model of the PCB (top side):
+
 [[images/top-side-pcb.jpg]]
 
 3D rendered model of the PCB (bottom side):
+
 [[images/bottom-side-pcb.jpg]]
