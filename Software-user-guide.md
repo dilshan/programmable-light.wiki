@@ -1,0 +1,1 @@
+This section explains software functionality and menu system of the light controller. All flows and messages described in this section are based on firmware release 1.0.
