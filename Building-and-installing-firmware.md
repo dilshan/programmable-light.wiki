@@ -1,0 +1,1 @@
+Before power on this light controller for the first time, you need to build and install firmware into ATmega8 microcontroller. The firmware of this light controller is available to clone at the [project page](https://github.com/dilshan/programmable-light). 
