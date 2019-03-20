@@ -12,4 +12,14 @@ AVR ISP adapter is required to upload the firmware into ATmega8 MCU. In given PC
 
 While at the prototyping stages I mainly used [USBasp](https://www.fischl.de/usbasp/) programmer to flash the light controller board. 
 
+[[images/isp-header.jpg]]
+
+Before upload firmware always make sure to verify the fuse settings of ATmega8 MCU. Improper fuse setting may induce unexpected behaviors and may sometimes lead to critical system failures. To work correctly with given firmware ATmega8 must have the following fuse settings:
+
+
+
 The generic steps to flash the light controller board are provided below:
+
+1. Disconnect 24V power input from the light controller board.
+2. Connect ISP header with AVR ISP programmer. Make sure to connect +5V and GND terminals in exact order. Wrong polarities may damage ATmega8 and other chips in light controller board.
+3. Connect the ISP adapter to the PC and start uploading firmware.
