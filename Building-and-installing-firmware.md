@@ -19,7 +19,7 @@ Before upload firmware always make sure to verify the fuse settings of ATmega8 M
 * Fuse low byte: 0xEF
 * Fuse high byte: 0xD9
 
-While setting up the fuse bits make sure that bit 7 of the high fuse (_RSTDISBL_) is set to unprogrammed (1) state. If _RSTDISBL_ is programmed, you may not be able to program the ATmega8 again using the ISP header. 
+While setting up the fuse bits make sure that bit 7 of the high fuse (_RSTDISBL_) is set to unprogrammed (1) state. If _RSTDISBL_ is programmed, you may not be able to flash the ATmega8 again using the ISP header. 
 
 The generic steps to flash the light controller board are provided below:
 
