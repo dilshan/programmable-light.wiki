@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="125.96818mm"
+   height="81.008636mm"
+   viewBox="0 0 446.34394 287.03848"
+   id="svg8133"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="block-diagram.svg">
+  <defs
+     id="defs8135">
+    <marker
+       inkscape:stockid="TriangleOutL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker11957"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path11959"
+         d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
+         style="fill:#aa4400;fill-opacity:1;fill-rule:evenodd;stroke:#aa4400;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(0.8,0.8)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleOutL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker11772"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path11774"
+         d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
+         style="fill:#006680;fill-opacity:1;fill-rule:evenodd;stroke:#006680;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(0.8,0.8)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleOutL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker11664"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path11666"
+         d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
+         style="fill:#006680;fill-opacity:1;fill-rule:evenodd;stroke:#006680;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(0.8,0.8)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleOutL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker11486"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path11488"
+         d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
+         style="fill:#aa4400;fill-opacity:1;fill-rule:evenodd;stroke:#aa4400;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(0.8,0.8)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleInL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="TriangleInL"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path8885"
+         d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
+         style="fill:#aa4400;fill-opacity:1;fill-rule:evenodd;stroke:#aa4400;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(-0.8,-0.8)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lstart"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path8770"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(1.1,0,0,1.1,1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleOutL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="TriangleOutL"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path8894"
+         d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(0.8,0.8)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lend"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path8773"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleOutL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="TriangleOutL-0"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path8894-6"
+         d="m 5.77,0 -8.65,5 0,-10 8.65,5 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1"
+         transform="scale(0.8,0.8)" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.28"
+     inkscape:cx="267.27406"
+     inkscape:cy="198.60895"
+     inkscape:document-units="px"
+     inkscape:current-layer="g11656"
+     showgrid="false"
+     showguides="false"
+     objecttolerance="10000"
+     guidetolerance="10000"
+     inkscape:snap-global="true"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-paths="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:snap-others="false"
+     inkscape:snap-grids="true"
+     inkscape:snap-to-guides="true"
+     inkscape:snap-page="false"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:window-width="1855"
+     inkscape:window-height="1056"
+     inkscape:window-x="65"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     showborder="false">
+    <inkscape:grid
+       type="xygrid"
+       id="grid8155"
+       originx="-118.9534"
+       originy="-713.46992" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata8138">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-118.9534,-51.853857)">
+    <g
+       id="g8199"
+       style="fill:#ffe6d5;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none">
+      <rect
+         y="172.85081"
+         x="280.21948"
+         height="79.022781"
+         width="119.56105"
+         id="rect8149"
+         style="opacity:1;fill:#ffe6d5;stroke:#aa4400;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         ry="4.5114427" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text8151"
+         y="216.30995"
+         x="301.5332"
+         style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none"
+           y="216.30995"
+           x="301.5332"
+           id="tspan8153"
+           sodipodi:role="line">ATmega8</tspan></text>
+    </g>
+    <g
+       id="g8191"
+       style="fill:#ffffff;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none">
+      <rect
+         y="172.85081"
+         x="120.48861"
+         height="79.022781"
+         width="119.56105"
+         id="rect8149-2"
+         style="opacity:1;fill:#ffffff;stroke:#000000;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         ry="4.5114427" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text8151-6"
+         y="217.8224"
+         x="147.41455"
+         style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none"
+           y="217.8224"
+           x="147.41455"
+           id="tspan8153-1"
+           sodipodi:role="line">DS1307</tspan></text>
+    </g>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.93327516px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#TriangleOutL)"
+       d="m 239.95973,187.3622 34.8401,0"
+       id="path8206"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#aa4400;stroke-width:0.93010873px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#TriangleInL)"
+       d="m 245.39591,237.3622 34.60409,0"
+       id="path11317"
+       inkscape:connector-curvature="0" />
+    <g
+       id="g11479"
+       transform="translate(-9.7751617e-6,14.999982)"
+       style="fill:#fff6d5">
+      <rect
+         y="277.83209"
+         x="280.46988"
+         height="45.060261"
+         width="119.06026"
+         id="rect11473"
+         style="opacity:1;fill:#fff6d5;stroke:#000000;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         ry="4.5301828" />
+      <text
+         sodipodi:linespacing="125%"
+         id="text11475"
+         y="311.28262"
+         x="292.26807"
+         style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         xml:space="preserve"><tspan
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:30px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';fill:#000000"
+           y="311.28262"
+           x="292.26807"
+           id="tspan11477"
+           sodipodi:role="line">00:00</tspan></text>
+    </g>
+    <path
+       style="fill:#aa4400;fill-opacity:1;fill-rule:evenodd;stroke:#aa4400;stroke-width:0.93643069px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker11486)"
+       d="m 340,252.3622 0,35.0761"
+       id="path11484"
+       inkscape:connector-curvature="0" />
+    <g
+       transform="translate(-0.53826454,-115.00001)"
+       id="g8191-9">
+      <g
+         id="g11656"
+         transform="translate(0,-4)">
+        <rect
+           style="opacity:1;fill:#d5f6ff;stroke:#006680;stroke-width:2;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect8149-2-9"
+           width="119.55495"
+           height="80.016678"
+           x="120.49166"
+           y="171.85387"
+           ry="4.5084009" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           x="179.60995"
+           y="206.83609"
+           id="text8151-6-1"
+           sodipodi:linespacing="125%"><tspan
+             sodipodi:role="line"
+             id="tspan8153-1-4"
+             x="182.21738"
+             y="206.83609"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';text-align:center;text-anchor:middle">+5V </tspan><tspan
+             id="tspan11654"
+             sodipodi:role="line"
+             x="179.60995"
+             y="225.58609"
+             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';text-align:center;text-anchor:middle">Regulator</tspan></text>
+        <path
+           style="fill:#006680;fill-opacity:1;fill-rule:evenodd;stroke:#006680;stroke-width:0.93643069px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker11664)"
+           d="m 175.53826,251.36221 0,35.0761"
+           id="path11662"
+           inkscape:connector-curvature="0" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#006680;stroke-width:0.9666186px;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;marker-end:url(#marker11772)"
+           d="m 240.44221,211.4212 100.18318,0 0,74.61145"
+           id="path11770"
+           inkscape:connector-curvature="0" />
+        <rect
+           style="opacity:1;fill:#d7f4e3;stroke:#16502d;stroke-width:2;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect11908"
+           width="119.0947"
+           height="79.594704"
+           x="445.74091"
+           y="291.56485"
+           ry="4.7974176" />
+      </g>
+    </g>
+    <text
+       sodipodi:linespacing="125%"
+       id="text8151-6-9"
+       y="208.49501"
+       x="505.38574"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';text-align:center;text-anchor:middle"
+         y="208.49501"
+         x="507.99316"
+         id="tspan8153-1-1"
+         sodipodi:role="line">MOSFET </tspan><tspan
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:15px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';text-align:center;text-anchor:middle"
+         y="227.24501"
+         x="505.38574"
+         sodipodi:role="line"
+         id="tspan11934">Driver</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="520"
+       y="162.3622"
+       id="text11928"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan11930"
+         x="520"
+         y="162.3622" /><tspan
+         sodipodi:role="line"
+         x="520"
+         y="212.3622"
+         id="tspan11932" /></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#aa4400;stroke-width:0.94290113px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#marker11957)"
+       d="m 400,212.3622 40.00781,0"
+       id="path11955"
+       inkscape:connector-curvature="0" />
+  </g>
+</svg>
