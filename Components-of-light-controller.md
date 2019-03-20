@@ -14,3 +14,7 @@ This section describes the functionality of all the switches, jumpers and connec
 
 [[images/bottom-controls.png]]
 
+1. **Battery holder:** Insert CR2032 or CR2025 type battery into this holder. This battery is used to maintain the system time during power interruptions. 
+2. **24V DC IN:** Connect 24V 1A or 1.5A DC power supply into this socket. 
+3. **LED connector:** Connect the 7W LED module into this connector. 
+4. **ISP header:** Use this port to flash ATmega8 MCU of the light controller board. More detail about this port is available at [Building and installing firmware](https://github.com/dilshan/programmable-light/wiki/Building-and-installing-firmware) section of this document.
