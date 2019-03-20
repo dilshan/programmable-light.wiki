@@ -1,0 +1,26 @@
+Following tools are necessary to assemble the light controller PCB:
+
+* Soldering iron with tiny tip (or SMD rework station)
+* Solder 
+* Solder flux
+* Couple of tweezers
+* Bench magnifying glass or microscope
+* Nipper or cutting tool
+
+During soldering try to solder small SMD components first. During the prototype construction, I solder SMD ICs first. After soldering ICs start with other SMD components such as resistors, capacitors, transistors, diodes, and crystals. 
+
+After soldering SMD components, install the remaining component in the following order:
+
+1. **Y2** - _32.768kHz crystal_
+2. **R19** - _2.2Ω resistor_
+3. **SW1, SW2, SW3** - _tactile push switches_
+4. **J1** - _2×3 pin header_
+5. **J2** - _2 way screw terminal_
+6. **BT1** - _CR2025 / CR2032 battery holder_
+7. **J3** - _DC barrel jack base_
+8. **U4** - _Seven segment display_
+
+## Soldering 7W LED module
+
+Before soldering 7W LED module, fix it to the given heatsink. To provide sufficient thermal transfer make sure to apply thermal grease between the LED module and heatsink. 
+
