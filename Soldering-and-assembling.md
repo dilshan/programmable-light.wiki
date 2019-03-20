@@ -33,7 +33,7 @@ Instead of using a built-in 7W LED driver, if you plan to use this controller wi
 
 [[images/jp1-open.jpg]]
 
-As mentioned above if you plan to use this controller with an external drive circuitry then you don't need to solder following components into the PCB.
+As mentioned above if you plan to use this controller with an external drive circuitry then you don't need to solder following components into the PCB:
 
 * R19, R20
 * Q5, Q6
