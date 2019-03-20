@@ -4,4 +4,10 @@ Light controller firmware is developed using [_Atmel AVR GNU Toolchain_](https:/
 
 The compiled firmware file is also available to download at the [release section](https://github.com/dilshan/programmable-light/releases) of the project page. 
 
-If you plan to build firmware using the source code, then use Atmel Studio 7 or newer version. The Atmel AVR GNU Toolchain is now part of Atmel Studio, and you don't need to do any additional downloads. 
+If you plan to build firmware using the source code, use Atmel Studio 7 or newer version. The Atmel AVR GNU Toolchain is now part of Atmel Studio, and you don't need to do any additional downloads. 
+
+## Flash microcontroller with firmware
+
+AVR ISP adapter is required to upload the firmware into ATmega8 MCU. In given PCB design ISP header can use to connect those programmers. The connection layout may depend on the programmer model. For more information refer the documentation provided with the ISP. 
+
+While at the prototyping stages I mainly used [USBasp](https://www.fischl.de/usbasp/) programmer to flash the light controller board. 
