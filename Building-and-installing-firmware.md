@@ -6,7 +6,7 @@ The compiled firmware file is also available to download at the [release section
 
 If you plan to build firmware using the source code, use Atmel Studio 7 or newer version. The Atmel AVR GNU Toolchain is now part of Atmel Studio, and you don't need to do any additional downloads. 
 
-## Flash microcontroller with firmware
+## Flash firmware into the microcontroller
 
 AVR ISP adapter is required to upload the firmware into ATmega8 MCU. In given PCB design ISP header can use to connect those programmers. The connection layout may depend on the programmer model. For more information refer the documentation provided with the ISP. 
 
