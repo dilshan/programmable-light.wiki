@@ -1,1 +1,3 @@
-This section explains software functionality and menu system of the light controller. All flows and messages described in this section are based on firmware release 1.0.
+This section explains software functionality and menu system of the light controller. All flows and messages describe in this section are based on firmware release 1.0.
+
+The PCB components use in this section are illustrated below. Refer [Components of light controller](https://github.com/dilshan/programmable-light/wiki/Components-of-light-controller) section to get more details about each component which explain in below image.
