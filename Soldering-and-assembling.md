@@ -20,6 +20,12 @@ After soldering SMD components, install the remaining component in the following
 7. **J3** - _DC barrel jack base_
 8. **U4** - _Seven segment display_
 
+After assembling board may look similar to the images in below:
+
+[[images/top-board-small.png]]
+
+[[images/bottom-board-small.png]]
+
 ## Soldering 7W LED module
 
 Before soldering 7W LED module, fix it to the given heatsink. To provide sufficient thermal transfer make sure to apply thermal grease between the LED module and heatsink. 
