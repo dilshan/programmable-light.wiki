@@ -36,7 +36,9 @@ _All the components listed below are based on version 1.1 of the schematic / PCB
 | LED                            | 7W LED module and heatsink                | 1        |       |
 | BT                             | 3V CR2025 / CR2032 battery                | 1        |       |
 
-## Component references and link to datasheets
+## Component datasheets
+
+This section contains links to datasheets of the semiconductors which used in this project. To build this project feel free to use substitute components which are available from different manufacturers. For example, instead of RF1S540SM, you can use [IRF540NS](www.irf.com/product-info/datasheets/data/irf540ns.pdf) SMD version.
 
 | Designator         | Component   | Vendor           | Description                                      | Product page                                                |
 |--------------------|-------------|------------------|--------------------------------------------------|-------------------------------------------------------------|
@@ -45,3 +47,4 @@ _All the components listed below are based on version 1.1 of the schematic / PCB
 | U3                 | MC34063AD   | ON Semiconductor | 1.5A, step-up/down/inverting switching regulator | http://www.onsemi.com/pub_link/Collateral/MC34063A-D.PDF    |
 | Q1, Q2, Q3, Q4, Q5 | MMBT3904    | ON Semiconductor | NPN general purpose amplifier                    | https://www.onsemi.com/pub/Collateral/PZT3904-D.pdf         |
 | Q6                 | RF1S540SM   | Harris           | N-Channel power MOSFET                           | https://users.ece.utexas.edu/~valvano/Datasheets/IRF540.pdf |
+| D1                 | SS14        | Vishay           | Schottky barrier rectifier                       | https://www.vishay.com/doc?88746   |
