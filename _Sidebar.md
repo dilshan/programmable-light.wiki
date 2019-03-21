@@ -3,7 +3,7 @@
 * [PCB design](https://github.com/dilshan/programmable-light/wiki/Printed-circuit-board)
 * [Soldering and assembling](https://github.com/dilshan/programmable-light/wiki/Soldering-and-assembling)
 * [Building and flash firmware](https://github.com/dilshan/programmable-light/wiki/Building-and-installing-firmware)
-* [Elements of PCB](https://github.com/dilshan/programmable-light/wiki/Components-of-light-controller)
+* [Components of light controller](https://github.com/dilshan/programmable-light/wiki/Components-of-light-controller)
 * [User guide](https://github.com/dilshan/programmable-light/wiki/Software-user-guide)
 * [Schematic](https://github.com/dilshan/programmable-light/blob/master/documents/schematic.pdf)
 * [Firmware source](https://github.com/dilshan/programmable-light/tree/master/firmware)
