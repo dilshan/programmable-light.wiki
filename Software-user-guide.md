@@ -49,3 +49,9 @@ The firmware is designed to switch to the idle state if the user is not involved
 * Change each digit in seven segment display by pressing **UP** and **DOWN** buttons. Press **MODE** button to switch to the next digit. At the end of the edit, the system returns to the main menu. 
 * Press **UP** or **DOWN** button until seven segment display change to "--".
 * Press **MODE** button and close the menu system.
+
+## Tutorial video
+
+Following video also demonstrate the steps explained above topics:
+
+[![How to configure a programmable light controller](https://img.youtube.com/vi/xRbHHeLgk-Y/0.jpg)](https://www.youtube.com/watch?v=xRbHHeLgk-Y)
