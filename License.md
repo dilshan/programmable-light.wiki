@@ -1,4 +1,6 @@
-Programmable light is an open hardware project. All the design files and firmware source files of this project are available to download at [code section](https://github.com/dilshan/programmable-light) of this site. 
+Programmable light is an OSHW certified project. All the design files and firmware source files of this project are available to download at [code section](https://github.com/dilshan/programmable-light) of this site. 
+
+[[[images/LK000002.svg]]](https://certification.oshwa.org/lk000002.html)
 
 Compiled binaries are also available at the [release section](https://github.com/dilshan/programmable-light/releases) of this site.
 
